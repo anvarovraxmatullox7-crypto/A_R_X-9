@@ -1,0 +1,102 @@
+.parent{
+    display: flex;
+    gap: 124px;
+    width: 1283;
+    height: 39;
+    top: 76px;
+    left: 63px;
+    padding-right: 20px;
+    padding-left: 20px;
+    gap: 124px;
+    range: 0 deg;
+    opacity: 1;
+    justify-content: center;
+}
+
+.stely{
+    text-align: center;
+    width: 301;
+    height: 77;
+    top: 250px;
+    left: 569px;
+    range: 0 deg;
+    opacity: 1;
+    font-family: Inter;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 64px;
+    padding-bottom: NONE;
+    line-height: 100%;
+    letter-spacing: 0%;
+}
+
+.padding{
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 1283;
+    height: 39;
+    top: 76px;
+    left: 63px;
+    padding-right: 20px;
+    padding-left: 20px;
+    gap: 124px;
+    range: 0 deg;
+    opacity: 1;
+
+}
+
+.children{
+    width: 558px;
+    height: 452px;
+    top: 448px;
+    left: 811px;
+    background-color: red;
+    border: 1px solid #000;
+}
+
+
+.code{
+    background-color: red;
+    width: 558px;
+    height: 452px;
+    top: 448px;
+    left: 811px;
+}
+
+.Rahmatullo{
+    color: white;
+    width: 165px;
+    height: 77px;
+    top: 635px;
+    left: 987px;
+    padding: 33%;
+    
+}
+
+.Yusuf{
+     color: white;
+    width: 165px;
+    height: 77px;
+    top: 635px;
+    left: 987px;
+    padding: 33%;
+    
+}
+
+
+.mode{
+    display: flex;
+    gap: 124px;
+    width: 1218;
+    height: 39;
+    top: 1157px;
+    left: 83px;
+    padding-right: 20px;
+    padding-left: 20px;
+    gap: 124px;
+    range: 0 deg;
+    opacity: 1;
+    justify-content: center;
+}
